@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EasyDm</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <h1>💬 EasyDm</h1>
+      <p id="essai-text">Essai gratuit : 7 jours restants</p>
+      <p id="compteur">10 / 10 messages restants aujourd'hui</p>
+    </div>
+
+    <div class="card">
+      <h2>Message reçu</h2>
+      <textarea id="messageInput" placeholder="Colle ici le message reçu..."></textarea>
+      <label class="upload-btn">
+        📸 Importer une capture d'écran
+        <input type="file" id="captureInput" accept="image/*" hidden>
+      </label>
+      <img id="preview" style="display:none; width:100%; border-radius:12px; margin-top:10px;">
+    </div>
+
+    <div class="card">
+      <h2>À qui tu parles ?</h2>
+      <div class="chips" id="personnes"></div>
+    </div>
+
+    <div class="card">
+      <h2>Choisis jusqu'à 3 styles <span id="styleCount">0/3</span></h2>
+      <div class="chips" id="styles"></div>
+    </div>
+
+    <div class="card">
+      <h2>Nombre de réponses : <span id="nbVal">4</span></h2>
+      <input type="range" id="nbReponses" min="2" max="6" value="4">
+      <p>2 ---------------- 6</p>
+      <label><input type="checkbox" id="court" checked> Messages courts uniquement</label>
+    </div>
+
+    <button id="genererBtn" class="btn-main">✨ Générer mes réponses</button>
+
+    <div id="resultats" class="card" style="display:none;">
+      <h2>Tes réponses</h2>
+      <div id="listeReponses"></div>
+    </div>
+
+    <button onclick="window.location.href='premium.html'" class="btn-premium">👑 Pass Illimité - 1000 F / mois</button>
+  </div>
+
+<script src="prompts.js"></script>
+<script src="app.js"></script>
+<script src="meta-ai.js"></script>
+<script src="server.js"></script>
+<script src="storage.js"></script>
+<script src="genere.js"></script>
+
+
+</body>
+</html>
